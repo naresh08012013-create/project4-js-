@@ -1,0 +1,26 @@
+<html>
+     <head>
+        <title>Project 4</title>
+    </head>
+    <body>
+        <p>Project 4</p>
+        <p id="demo"></p>
+        <script>
+            function sumAll(){ 
+                var sum= 0;
+                for(var i = 0; i < arguments.length; i++) {
+                    sum += arguments[i];
+                }
+                return sum;
+            }
+                document.getElementById("demo").innerHTML = sumAll(1, 123, 500, 115, 44, 88);
+                var value = Math.sin(45);
+                document.write("The sin of 45 is: " + value +"<br>");
+                var value1 = Math.cos(45);
+                document.write("The cos of 45 is: " + value1 +"<br>");
+                var value2 = Math.tan(45);
+                document.write("The tan of 45 is: " + value2 +"<br>");
+            
+        </script>
+    </body>
+</html>
